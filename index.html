@@ -1,11 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080b20">
-
 <title>Gautam Jha | Learning Community</title>
 
 <!-- META PIXEL -->
@@ -18,33 +16,20 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-
 fbq('init', '1115578121196273');
 fbq('track', 'PageView');
 </script>
-
 <noscript>
 <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1115578121196273&ev=PageView&noscript=1"
-alt="">
+src="https://www.facebook.com/tr?id=1115578121196273&ev=PageView&noscript=1" alt="">
 </noscript>
 <!-- END META PIXEL -->
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
+* { margin: 0; padding: 0; box-sizing: border-box; }
 body {
   min-height: 100vh;
-  background: radial-gradient(
-    ellipse at 50% 20%,
-    #171438 0%,
-    #080b20 55%,
-    #030611 100%
-  );
+  background: radial-gradient(ellipse at 50% 20%, #171438 0%, #080b20 55%, #030611 100%);
   font-family: Arial, Helvetica, sans-serif;
   color: #fff;
   display: flex;
@@ -53,308 +38,138 @@ body {
   padding: 12px;
   overflow-x: hidden;
 }
-
 .main-card {
-  width: 100%;
-  max-width: 390px;
-  position: relative;
-  padding: 24px 17px 18px;
-  border-radius: 24px;
-  background: linear-gradient(145deg,#10132c,#080b1d 75%);
-  box-shadow:
-    0 0 20px rgba(0,210,255,.12),
-    0 0 35px rgba(210,0,255,.10);
+  width: 100%; max-width: 390px; position: relative; padding: 24px 17px 18px;
+  border-radius: 24px; background: linear-gradient(145deg,#10132c,#080b1d 75%);
+  box-shadow: 0 0 20px rgba(0,210,255,.12), 0 0 35px rgba(210,0,255,.10);
 }
-
 .main-card::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: 25px;
-  padding: 1px;
-  background: linear-gradient(
-    145deg,#00eaff,#a52cff,#ff3c9c,#00eaff
-  );
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  pointer-events: none;
+  content: ""; position: absolute; inset: -1px; border-radius: 25px; padding: 1px;
+  background: linear-gradient(145deg,#00eaff,#a52cff,#ff3c9c,#00eaff);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
 }
-
-.profile-area {
-  text-align: center;
-  margin-bottom: 18px;
-}
-
+.profile-area { text-align: center; margin-bottom: 18px; }
 .profile-ring {
-  width: 108px;
-  height: 108px;
-  padding: 4px;
-  margin: 0 auto 13px;
-  border-radius: 50%;
+  width: 108px; height: 108px; padding: 4px; margin: 0 auto 13px; border-radius: 50%;
   background: linear-gradient(135deg,#ff38ae,#00eaff,#b52aff);
-  box-shadow:
-    0 0 15px rgba(255,45,170,.45),
-    0 0 22px rgba(0,220,255,.28);
+  box-shadow: 0 0 15px rgba(255,45,170,.45), 0 0 22px rgba(0,220,255,.28);
 }
-
 .profile-ring img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 2px solid #10132b;
+  width: 100%; height: 100%; display: block; object-fit: cover; border-radius: 50%; border: 2px solid #10132b;
 }
-
-h1 {
-  font-size: 21px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  color: #e7faff;
-  text-shadow: 0 0 12px rgba(0,220,255,.3);
-}
-
-.services {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-}
-
+h1 { font-size: 21px; font-weight: 800; letter-spacing: 1px; color: #e7faff; text-shadow: 0 0 12px rgba(0,220,255,.3); }
+.services { display: flex; flex-direction: column; gap: 9px; }
 .service {
-  display: flex;
-  align-items: center;
-  min-height: 48px;
-  padding: 9px 11px;
-  border-radius: 12px;
-  background: linear-gradient(
-    100deg,rgba(13,35,55,.85),rgba(19,17,46,.85)
-  );
-  border: 1px solid rgba(0,220,255,.35);
-  font-size: 12px;
-  font-weight: 600;
-  color: #edf7ff;
+  display: flex; align-items: center; min-height: 48px; padding: 9px 11px; border-radius: 12px;
+  background: linear-gradient(100deg,rgba(13,35,55,.85),rgba(19,17,46,.85));
+  border: 1px solid rgba(0,220,255,.35); font-size: 12px; font-weight: 600; color: #edf7ff;
 }
-
-.service:nth-child(2) {
-  border-color: rgba(0,240,180,.35);
-}
-
-.service:nth-child(3) {
-  border-color: rgba(255,210,50,.35);
-}
-
-.service:nth-child(4) {
-  border-color: rgba(194,70,255,.4);
-}
-
+.service:nth-child(2) { border-color: rgba(0,240,180,.35); }
+.service:nth-child(3) { border-color: rgba(255,210,50,.35); }
+.service:nth-child(4) { border-color: rgba(194,70,255,.4); }
 .service-icon {
-  width: 27px;
-  height: 27px;
-  flex-shrink: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-right: 9px;
-  border-radius: 8px;
-  background: rgba(0,220,255,.15);
-  border: 1px solid rgba(0,220,255,.3);
-  font-size: 14px;
+  width: 27px; height: 27px; flex-shrink: 0; display: flex; justify-content: center; align-items: center;
+  margin-right: 9px; border-radius: 8px; background: rgba(0,220,255,.15);
+  border: 1px solid rgba(0,220,255,.3); font-size: 14px;
 }
-
-.description {
-  text-align: center;
-  margin: 17px 0 13px;
-  font-size: 11px;
-  color: #cbd4ee;
-  line-height: 1.6;
-}
-
-/* BUTTON WITHOUT LINK */
+.description { text-align: center; margin: 17px 0 13px; font-size: 11px; color: #cbd4ee; line-height: 1.6; }
 .telegram-btn {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  min-height: 52px;
-  padding: 14px 10px;
-  border-radius: 30px;
-  background: linear-gradient(
-    100deg,#18ddec,#387eff,#d62be9
-  );
-  color: #fff;
-  font-size: 14px;
-  font-weight: 900;
-  letter-spacing: .3px;
-  box-shadow:
-    0 0 18px rgba(0,210,255,.32),
-    0 0 20px rgba(200,30,255,.15);
-  cursor: default;
-  user-select: none;
+  display: flex; justify-content: center; align-items: center; width: 100%; min-height: 52px; padding: 14px 10px;
+  border: 0; border-radius: 30px; background: linear-gradient(100deg,#18ddec,#387eff,#d62be9);
+  color: #fff; font-size: 14px; font-weight: 900; letter-spacing: .3px;
+  box-shadow: 0 0 18px rgba(0,210,255,.32), 0 0 20px rgba(200,30,255,.15); cursor: pointer;
 }
-
-.hindi-text {
-  text-align: center;
-  color: #ffd83d;
-  font-size: 11px;
-  font-weight: bold;
-  line-height: 1.6;
-  margin: 13px 0 15px;
-}
-
+.telegram-btn:disabled { opacity: .7; cursor: wait; }
+.join-status { min-height: 18px; margin-top: 9px; text-align: center; font-size: 11px; color: #d7e8ff; line-height: 1.5; }
+.hindi-text { text-align: center; color: #ffd83d; font-size: 11px; font-weight: bold; line-height: 1.6; margin: 13px 0 15px; }
 .agency {
-  text-align: center;
-  padding: 10px 5px;
-  border-radius: 30px;
-  border: 1px solid transparent;
-  background:
-    linear-gradient(#10152a,#10152a) padding-box,
-    linear-gradient(90deg,#00eaff,#ff39b6,#ffe35c) border-box;
-  font-size: 10px;
-  color: #f4f4ff;
-  letter-spacing: .3px;
+  text-align: center; padding: 10px 5px; border-radius: 30px; border: 1px solid transparent;
+  background: linear-gradient(#10152a,#10152a) padding-box, linear-gradient(90deg,#00eaff,#ff39b6,#ffe35c) border-box;
+  font-size: 10px; color: #f4f4ff; letter-spacing: .3px;
 }
-
-.agency strong {
-  color: #ffbd49;
-}
-
-.footer {
-  text-align: center;
-  margin-top: 16px;
-  color: #8892ad;
-  font-size: 9px;
-  line-height: 1.8;
-}
-
-.footer-links {
-  margin-bottom: 7px;
-}
-
-.footer-links span {
-  color: #a9b4d0;
-  margin: 0 5px;
-  text-decoration: underline;
-}
-
-.footer-note {
-  font-size: 8px;
-  color: #75809c;
-  margin-top: 9px;
-  line-height: 1.7;
-}
-
+.agency strong { color: #ffbd49; }
+.footer { text-align: center; margin-top: 16px; color: #8892ad; font-size: 9px; line-height: 1.8; }
+.footer-links { margin-bottom: 7px; }
+.footer-links span { color: #a9b4d0; margin: 0 5px; text-decoration: underline; }
+.footer-note { font-size: 8px; color: #75809c; margin-top: 9px; line-height: 1.7; }
 @media(max-width:380px) {
-  body {
-    padding: 10px;
-    align-items: flex-start;
-  }
-
-  .main-card {
-    padding: 20px 14px 15px;
-  }
-
-  .profile-ring {
-    width: 100px;
-    height: 100px;
-  }
-
-  h1 {
-    font-size: 19px;
-  }
-
-  .service {
-    min-height: 46px;
-    font-size: 11px;
-  }
-
-  .telegram-btn {
-    font-size: 13px;
-  }
+  body { padding: 10px; align-items: flex-start; }
+  .main-card { padding: 20px 14px 15px; }
+  .profile-ring { width: 100px; height: 100px; }
+  h1 { font-size: 19px; }
+  .service { min-height: 46px; font-size: 11px; }
+  .telegram-btn { font-size: 13px; }
 }
 </style>
 </head>
-
 <body>
-
 <div class="main-card">
-
-  <!-- PROFILE -->
   <div class="profile-area">
     <div class="profile-ring">
-      <img
-        src="https://i.ibb.co/ZzJtSQxj/photo-2026-10-15-14-34-17.jpg"
-        alt="Gautam Jha">
+      <img src="https://i.ibb.co/ZzJtSQxj/photo-2026-10-15-14-34-17.jpg" alt="Gautam Jha">
     </div>
-
     <h1>Gautam Jha</h1>
   </div>
 
-  <!-- SERVICES -->
   <div class="services">
-
-    <div class="service">
-      <span class="service-icon">🌐</span>
-      Learning &amp; Educational Sessions
-    </div>
-
-    <div class="service">
-      <span class="service-icon">📊</span>
-      Market Concepts &amp; Awareness
-    </div>
-
-    <div class="service">
-      <span class="service-icon">💎</span>
-      Chart Reading Concepts
-    </div>
-
-    <div class="service">
-      <span class="service-icon">▤</span>
-      Educational Case Discussions
-    </div>
-
+    <div class="service"><span class="service-icon">🌐</span>Learning &amp; Educational Sessions</div>
+    <div class="service"><span class="service-icon">📊</span>Market Concepts &amp; Awareness</div>
+    <div class="service"><span class="service-icon">💎</span>Chart Reading Concepts</div>
+    <div class="service"><span class="service-icon">▤</span>Educational Case Discussions</div>
   </div>
 
-  <p class="description">
-    Join our learning community and grow your knowledge.
-  </p>
+  <p class="description">Join our learning community and grow your knowledge.</p>
+  <button class="telegram-btn" id="telegram-join" type="button">JOIN TELEGRAM</button>
+  <p class="join-status" id="join-status" role="status" aria-live="polite"></p>
 
-  <!-- BUTTON: NO TELEGRAM LINK -->
-  <div class="telegram-btn">
-    JOIN TELEGRAM
-  </div>
+  <p class="hindi-text">निवेश समझें और बेहतर बनें, तो कामयाबी जरूर मिलेगी।</p>
+  <div class="agency">Managed by <strong>JBB ADS AGENCY</strong></div>
 
-  <p class="hindi-text">
-    निवेश समझें और बेहतर बनें, तो कामयाबी जरूर मिलेगी।
-  </p>
-
-  <!-- AGENCY -->
-  <div class="agency">
-    Managed by <strong>JBB ADS AGENCY</strong>
-  </div>
-
-  <!-- FOOTER -->
   <div class="footer">
-
-    <div class="footer-links">
-      <span>Privacy</span> •
-      <span>Admin Dashboard</span>
-    </div>
-
-    <p>
-      We use the Meta Pixel to measure website visits and improve
-      this page's performance and measurement.
-    </p>
-
-    <p class="footer-note">
-      This site is not part of Facebook™ or endorsed by Facebook™.
-    </p>
-
+    <div class="footer-links"><span>Privacy</span> • <span>Admin Dashboard</span></div>
+    <p>We use Meta Pixel and Conversions API to measure page visits and Telegram join requests. When you request to join, Telegram account identifiers and available page attribution data may be shared with Meta.</p>
+    <p class="footer-note">This site is not part of Facebook™ or endorsed by Facebook™. Please review and update your privacy notice to reflect your data practices.</p>
   </div>
-
 </div>
 
+<script>
+(function () {
+  const button = document.getElementById('telegram-join');
+  const status = document.getElementById('join-status');
+
+  function readCookie(name) {
+    const prefix = name + '=';
+    const item = document.cookie.split('; ').find((cookie) => cookie.startsWith(prefix));
+    return item ? decodeURIComponent(item.slice(prefix.length)) : undefined;
+  }
+
+  button.addEventListener('click', async function () {
+    button.disabled = true;
+    status.textContent = 'Creating your admin-approval invite link…';
+
+    try {
+      const response = await fetch('/api/telegram-invite', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          fbp: readCookie('_fbp'),
+          fbc: readCookie('_fbc'),
+          pageUrl: window.location.href
+        })
+      });
+      const result = await response.json();
+      if (!response.ok || !result.inviteLink) {
+        throw new Error(result.error || 'Could not create an invite link. Please try again.');
+      }
+      status.textContent = 'Opening Telegram. Your join request will need admin approval.';
+      window.location.assign(result.inviteLink);
+    } catch (error) {
+      status.textContent = error.message || 'Something went wrong. Please try again.';
+      button.disabled = false;
+    }
+  });
+})();
+</script>
 </body>
 </html>
